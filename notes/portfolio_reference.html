@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nicola Marques Portfolio</title>
+<meta name="claude:search" content="A one-page portfolio for a creative producer and project manager. It lists selected campaign productions with client, role and scale, then the businesses she built, including a screenshot of her own operations software. Laid out like a production contact sheet with large figures and links to each campaign.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, confident, a producer's own record of work; numbers carry the story.
+   IDEA: a production contact sheet: frames, slate labels, delivery counts.
+   PICTURE: a film-strip contact sheet with each campaign as a frame.
+   COLOUR and TYPE: white ground, near-black ink, deep claret accent, slate support; Archivo display + Source Sans 3.
+   LAYOUT: hero with strip, selected work grid, businesses with screenshot, awards, closing line. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121214);--ink:light-dark(#16161a,#ececef);--mut:light-dark(#5b5d66,#a3a5ae);--line:light-dark(#e4e4e8,#2a2b31);--card:light-dark(#f6f6f8,#1a1b20);--acc:light-dark(#8a1c2e,#e0566d);--film:light-dark(#1c1c21,#08080a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,system-ui,sans-serif;margin:0;text-wrap:balance}
+a{color:var(--acc)}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero .wrap{display:grid;gap:clamp(24px,4vw,48px)}
+.hero h1{font-size:clamp(36px,6vw,56px);line-height:1.05;font-weight:800}
+.role{font-family:Archivo,sans-serif;font-weight:700;color:var(--acc);font-size:20px;margin:10px 0 14px}
+.intro{max-width:62ch;color:var(--mut);margin:0}
+.strip{background:var(--film);border-radius:6px;padding:22px 0;position:relative;overflow:hidden}
+.strip::before,.strip::after{content:"";position:absolute;left:0;right:0;height:10px;background:repeating-linear-gradient(90deg,transparent 0 14px,#3a3a42 14px 26px)}
+.strip::before{top:6px}.strip::after{bottom:6px}
+.frames{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 12px;scrollbar-width:none}
+.frame{flex:0 0 auto;width:clamp(150px,22vw,200px);aspect-ratio:4/3;scroll-snap-align:start;border-radius:3px;padding:12px;display:flex;flex-direction:column;justify-content:space-between;color:#fff;text-decoration:none}
+.frame b{font-family:Archivo,sans-serif;font-size:15px;line-height:1.15}
+.frame span{font-size:13px;opacity:.85}
+.frame em{font-style:normal;font-family:Archivo,sans-serif;font-weight:800;font-size:26px;line-height:1}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px}
+.stat em{display:block;font-style:normal;font-family:Archivo,sans-serif;font-weight:800;font-size:clamp(28px,4vw,38px);line-height:1}
+.stat span{font-size:14px;color:var(--mut)}
+</style>
+<header class="band hero">
+  <div class="wrap">
+    <div>
+      <h1>Nicola Marques</h1>
+      <p class="role">Creative producer &amp; project manager</p>
+      <p class="intro">Ten years turning briefs into delivered campaigns. Co-founder and Head of Production at SingleFrame Studios (Lisbon / London), producing campaigns for Prime Video, Paramount+, TikTok and Essie. Now founder of Via Vinho, a profitable private wine-experience business in Lisbon, run on software I built.</p>
+    </div>
+    <div class="strip" aria-label="Campaign contact sheet"><div class="frames" id="frames"></div></div>
+    <div class="stats">
+      <div class="stat"><em>5,000+</em><span>assets in one campaign</span></div>
+      <div class="stat"><em>21</em><span>locations in one launch</span></div>
+      <div class="stat"><em>Up to 50</em><span>artists &amp; freelancers coordinated</span></div>
+      <div class="stat"><em>£850K</em><span>largest single campaign budget</span></div>
+    </div>
+  </div>
+</header>
+
+<style>
+.work{border-top:1px solid var(--line)}
+.work h2,.biz h2{font-size:32px;margin-bottom:6px}
+.sub{color:var(--mut);margin:0 0 26px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:18px}
+.card{background:var(--card);border-radius:8px;padding:22px;display:flex;flex-direction:column;gap:8px}
+.card h3{font-size:21px;line-height:1.15}
+.meta{font-size:14px;color:var(--mut)}
+.meta b{color:var(--ink);font-weight:600}
+.card p{margin:0}
+.card .big{font-family:Archivo,sans-serif;font-weight:800;color:var(--acc);font-size:17px}
+.card a{margin-top:auto;padding-top:6px;font-weight:600;text-decoration:none;min-height:44px;display:flex;align-items:center}
+.card a:hover{text-decoration:underline}
+.lk{display:flex;flex-wrap:wrap;gap:0 16px;margin-top:auto}.lk a{margin-top:0}
+</style>
+<section class="band work">
+  <div class="wrap">
+    <h2>Selected productions</h2>
+    <p class="sub">Campaigns I produced at SingleFrame Studios. Each link opens the full case study.</p>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<style>
+.biz{background:var(--card)}
+.bgrid{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.bcard{background:var(--bg);border-radius:8px;padding:22px}
+.bcard h3{font-size:22px;margin-bottom:6px}
+.bcard p{margin:0 0 10px}
+.shot{grid-column:1/-1;background:var(--bg);border-radius:8px;padding:22px}
+.shot img{width:100%;height:auto;border-radius:6px;border:1px solid var(--line);display:block}
+.shot figcaption{color:var(--mut);font-size:14px;margin-top:10px}
+</style>
+<section class="band biz">
+  <div class="wrap">
+    <h2>Businesses I built</h2>
+    <p class="sub">Production discipline applied to my own companies.</p>
+    <div class="bgrid">
+      <div class="bcard">
+        <h3>SingleFrame Studios</h3>
+        <p class="meta"><b>Co-founder &amp; Head of Production</b> · Lisbon / London</p>
+        <p>Grew from VFX producer to co-founder of the studio, owning the production pipeline, resourcing, budgets and client delivery across creative, VFX, editing and accounts.</p>
+        <a href="https://www.singleframe.co.uk/">singleframe.co.uk ↗</a>
+      </div>
+      <div class="bcard">
+        <h3>Via Vinho</h3>
+        <p class="meta"><b>Founder &amp; Operations Lead</b> · Lisbon, since 2024</p>
+        <p>Built a private wine-experience company into a profitable business: product design, pricing, estate partnerships, marketing, the booking funnel and on-the-day delivery across four wine regions.</p>
+        <a href="https://viavinho.net/">viavinho.net ↗</a>
+      </div>
+      <figure class="shot">
+        <img src="vvos.png" alt="Screenshot of VVOS, the Via Vinho Operating System, showing the suppliers database with region, category and experience counts" width="1194" height="704" loading="lazy">
+        <figcaption>VVOS, the Via Vinho Operating System: operations software I built with AI-assisted tools to run suppliers, experiences, tours, bookings, quotes, events and analytics in one place. Supplier names blurred.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<style>
+.awards .wrap{display:grid;gap:12px}
+.awards h2{font-size:26px}
+.aw{display:flex;flex-wrap:wrap;gap:10px 28px;margin:0;padding:0;list-style:none}
+.aw li{font-family:Archivo,sans-serif;font-weight:700;font-size:18px}
+.aw li span{display:block;font-family:"Source Sans 3",sans-serif;font-weight:400;font-size:14px;color:var(--mut)}
+.close{border-top:1px solid var(--line);color:var(--mut)}
+</style>
+<section class="band awards">
+  <div class="wrap">
+    <h2>Recognition</h2>
+    <ul class="aw">
+      <li>Silver Clio<span>Prime Video, The Boys</span></li>
+      <li>Two Gold NYX Awards<span>TikTok campaigns</span></li>
+      <li>Adweek honourable mention<span>Prime Video, The Tomorrow War</span></li>
+      <li>Ad of the Day<span>Ads of Brands, The Tomorrow War</span></li>
+    </ul>
+  </div>
+</section>
+<footer class="band close">
+  <div class="wrap">Open to creative production, creative operations and project management roles, remote or Lisbon-based.</div>
+</footer>
+
+<script>
+{
+const work=[
+ {t:"The Rings of Power",c:"Prime Video",r:"Head of Production",big:"5,000+ assets across 21 locations",d:"Character-led out-of-home and digital launch across Europe, including a 180-metre, to-scale outdoor piece. 27 artists across 7 countries.",u:"https://www.singleframe.co.uk/work/the-rings-of-power",col:"#3b2f1e"},
+ {t:"The Boys",c:"Prime Video",r:"Production lead, team of 5",big:"Silver Clio",d:"Large-scale European season launch with comic-style artwork, oversized formats and a party-style activation in capital cities.",u:"https://www.singleframe.co.uk/work/the-boys",col:"#6e1420"},
+ {t:"Reacher",c:"Prime Video",r:"Lead Producer",big:"7 → 15 locations, nearly 2,000 assets",d:"European launch built from two supplied artworks with bespoke CGI. It performed so well the rollout doubled from 7 to 15 locations.",u:"https://www.singleframe.co.uk/work/reacher",col:"#24313d"},
+ {t:"Star Trek: Picard",c:"Paramount+",r:"Head of Production",big:"£850K campaign",d:"A custom 3D campaign system built from a single image, including an anamorphic 3D dogfight billboard (an optical illusion) for a Nordics takeover.",u:"https://www.singleframe.co.uk/work/star-trek-picard",col:"#1d2a4a"},
+ {t:"Star Trek 60",c:"Paramount+",r:"Freelance producer, 2026",big:"King's Cross takeover",d:"60th-anniversary artwork for a station takeover in London: starship corridor walls and transporter-style pillars.",u:"https://www.singleframe.co.uk/work/star-trek-60",col:"#2b2340"},
+ {t:"TikTok campaigns",c:"TikTok",r:"Production",big:"Two Gold NYX Awards",d:"Award-winning social and digital campaigns for TikTok. Selected work on Instagram:",links:["https://www.instagram.com/p/CxcrtP9inxm/","https://www.instagram.com/p/Cxv44A1ijBU/","https://www.instagram.com/p/CxF4yeGqsRh/","https://www.instagram.com/p/Cwhjt4CIj3O/","https://www.instagram.com/p/CuCBDjAqHS5/"],col:"#0f2b2e"},
+ {t:"The Tomorrow War",c:"Amazon Studios, with agency SMALL",r:"VFX Producer",big:"Ad of the Day · Adweek mention",d:"Nordic billboards pairing famous landmarks today with their destruction in 2051.",u:"https://www.singleframe.co.uk/work/the-tomorrow-war",col:"#33302b"},
+ {t:"Essie",c:"Essie",r:"VFX Producer",big:"30-second TV commercial",d:"VFX production for a 30-second TVC.",u:"https://www.singleframe.co.uk/work/essie",col:"#5a2639"}
+];
+const esc=s=>String(s).replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
+document.getElementById('frames').innerHTML=work.map(w=>`<a class="frame" href="${esc(w.u||w.links[0])}" style="background:${w.col}"><span>${esc(w.c)}</span><b>${esc(w.t)}</b><span>${esc(w.r)}</span></a>`).join('');
+document.getElementById('grid').innerHTML=work.map(w=>`<article class="card"><h3>${esc(w.t)}</h3><div class="meta">${esc(w.c)} · <b>${esc(w.r)}</b></div><p class="big">${esc(w.big)}</p><p>${esc(w.d)}</p>${w.links?`<div class="lk">${w.links.map((l,i)=>`<a href="${esc(l)}">Post ${i+1} ↗</a>`).join('')}</div>`:`<a href="${esc(w.u)}">View campaign ↗</a>`}</article>`).join('');
+}
+</script>
+</body>
+</html>
