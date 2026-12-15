@@ -4,10 +4,8 @@
   const external = (url, label) => `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${label}</a>`;
   const contact = window.PORTFOLIO_CONTACT;
   const contactHidden = !contact;
-  const isTodo = value => /^\s*TODO\b/i.test(String(value));
-  const showValue = value => !isTodo(value);
   const projectLinks = p => `<div class="lk">${p.watchUrl?external(p.watchUrl,'Watch on Instagram ↗'):external(p.url,'View campaign ↗')}${p.extraLink?external(p.extraLink.url,esc(p.extraLink.label)):''}</div>`;
-  const caseFields = [['brief','The brief.'],['role','My role.'],['scale','Scale.'],['hardPart','The hard part.'],['delivered','Delivered.']];
+  const caseFields = [['brief','The brief'],['role','My role'],['scale','Scale'],['hardPart','The hard part'],['delivered','Delivered']];
   const casePanel = p => p.caseStudy ? `<details class="case-study"><summary>Read the case study</summary><div class="case-panel">${caseFields.filter(([key])=>p.caseStudy[key]).map(([key,label])=>`<section class="case-section"><p class="case-label">${label}</p><p>${esc(p.caseStudy[key])}</p></section>`).join('')}</div></details>` : '';
   const cvHref = contactHidden ? '/assets/Nicola_Marques_CV_2027_no_contact.pdf' : '/assets/Nicola_Marques_CV_2027.pdf';
   document.getElementById('app').innerHTML = `
