@@ -1,6 +1,6 @@
 /* Edit portfolio facts and projects here. Update TODO items when confirmed. */
 window.PORTFOLIO = {
-  intro: "I'm a creative producer and project manager. For five years at SingleFrame Studios I kept the house running on campaigns for Prime Video, TikTok and Essie, and when things went to pieces, I was the one who put them back together. Now I run Via Vinho, my own wine-experience business in Lisbon, on software I built.",
+  intro: "I'm a creative producer and project manager. For over four years at SingleFrame Studios I kept the house running on campaigns for Prime Video, TikTok and Essie, and when things went to pieces, I was the one who put them back together. Now I run Via Vinho, my own wine-experience business in Lisbon, on software I built.",
   stats: [["5,000+","assets in one campaign"],["21","locations in one launch"],["Up to 50","artists & freelancers coordinated"],["£850K","largest single campaign budget"]],
   projects: [
     {slug:"the-rings-of-power",title:"The Rings of Power",client:"Prime Video",role:"Head of Production",scale:"5,000+ assets across 21 locations",description:"Character-led out-of-home and digital launch across Europe, including a 180-metre, to-scale outdoor piece. 27 artists across 7 countries.",url:"https://www.singleframe.co.uk/work/the-rings-of-power",image:"Rings_of_power.webp",color:"#3b2f1e"},
@@ -18,5 +18,4 @@ window.PORTFOLIO = {
   ],
   vvosCaption:"VVOS, the Via Vinho Operating System: operations software I built with AI-assisted tools to run suppliers, experiences, tours, bookings, quotes, events and analytics in one place. Supplier names blurred.",
   awards:[["Silver Clio","Prime Video, The Boys"],["Two Gold NYX Awards","TikTok campaigns"],["Adweek honourable mention","Prime Video, The Tomorrow War"],["Ad of the Day","Ads of Brands, The Tomorrow War"]],
-  email:"marques.nicola@gmail.com",linkedin:"https://linkedin.com/in/nicola-marques"
 };
